@@ -150,12 +150,13 @@ export default function Portfolio() {
       >
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6">
           <Card className="md:col-span-2 p-6 flex items-center justify-center glass-card glass-highlight">
-            <div className="text-6xl font-bold text-foreground rounded-full w-28 h-28 flex items-center justify-center bg-primary/10 border-2 border-primary/20">
+            <div className="text-6xl font-bold text-foreground rounded-full w-28 h-28 flex items-center justify-center overflow-hidden bg-primary/10 border-2 border-primary/20">
               <Image
-                src="/images/herologo-optimized.png"
+                src="/images/hero_avatar-optimized.jpg"
                 alt="Ace Labador"
                 width={100}
                 height={100}
+                className="rounded-full object-cover"
                 priority
               />
             </div>
